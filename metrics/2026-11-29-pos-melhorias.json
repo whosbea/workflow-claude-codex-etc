@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "label": "pos-melhorias",
+    "date": "2026-11-29",
+    "since": "2026-11-23",
+    "until": "2026-11-29",
+    "token_estimate_method": "chars/4"
+  },
+  "part_a": {
+    "claude_md": {
+      "path": "/Users/bea/.claude/CLAUDE.md",
+      "resolved": "/Users/bea/workspace/workflow-claude-codex-etc/AGENTS.md",
+      "files": 1,
+      "words": 1359,
+      "chars": 8933,
+      "tokens_est": 2233
+    },
+    "counts": {
+      "skills": 67,
+      "agents": 11,
+      "commands": 6
+    },
+    "skills_without_skill_md": [
+      "synced"
+    ],
+    "skills": {
+      "frontmatter_total": {
+        "files": 67,
+        "words": 2321,
+        "chars": 16876,
+        "tokens_est": 4219
+      },
+      "frontmatter_top": [
+        {
+          "name": "impeccable",
+          "words": 121,
+          "chars": 925,
+          "tokens_est": 231
+        },
+        {
+          "name": "mobile-native",
+          "words": 127,
+          "chars": 771,
+          "tokens_est": 193
+        },
+        {
+          "name": "animate-expo",
+          "words": 84,
+          "chars": 555,
+          "tokens_est": 139
+        },
+        {
+          "name": "write-swift",
+          "words": 76,
+          "chars": 513,
+          "tokens_est": 128
+        },
+        {
+          "name": "ponytail-review",
+          "words": 62,
+          "chars": 507,
+          "tokens_est": 127
+        },
+        {
+          "name": "animate",
+          "words": 75,
+          "chars": 499,
+          "tokens_est": 125
+        },
+        {
+          "name": "improve-animations",
+          "words": 77,
+          "chars": 485,
+          "tokens_est": 121
+        },
+        {
+          "name": "animation-vocabulary",
+          "words": 76,
+          "chars": 464,
+          "tokens_est": 116
+        },
+        {
+          "name": "apple-design",
+          "words": 52,
+          "chars": 457,
+          "tokens_est": 114
+        },
+        {
+          "name": "ask-sonner",
+          "words": 69,
+          "chars": 453,
+          "tokens_est": 113
+        },
+        {
+          "name": "ponytail-audit",
+          "words": 61,
+          "chars": 448,
+          "tokens_est": 112
+        },
+        {
+          "name": "ponytail-debt",
+          "words": 62,
+          "chars": 431,
+          "tokens_est": 108
+        },
+        {
+          "name": "find-animation-opportunities",
+          "words": 59,
+          "chars": 406,
+          "tokens_est": 102
+        },
+        {
+          "name": "graphify",
+          "words": 54,
+          "chars": 383,
+          "tokens_est": 96
+        },
+        {
+          "name": "design-presets",
+          "words": 48,
+          "chars": 381,
+          "tokens_est": 95
+        }
+      ],
+      "body_total": {
+        "files": 67,
+        "words": 76001,
+        "chars": 510039,
+        "tokens_est": 127514
+      },
+      "body_top": [
+        {
+          "name": "design-taste-frontend",
+          "words": 12853,
+          "chars": 87126,
+          "tokens_est": 21782
+        },
+        {
+          "name": "write-swift",
+          "words": 6053,
+          "chars": 42214,
+          "tokens_est": 10554
+        },
+        {
+          "name": "graphify",
+          "words": 5211,
+          "chars": 41216,
+          "tokens_est": 10304
+        },
+        {
+          "name": "humanizer",
+          "words": 4593,
+          "chars": 28696,
+          "tokens_est": 7174
+        },
+        {
+          "name": "emil-design-eng",
+          "words": 3865,
+          "chars": 27029,
+          "tokens_est": 6757
+        },
+        {
+          "name": "apple-design",
+          "words": 3479,
+          "chars": 22880,
+          "tokens_est": 5720
+        },
+        {
+          "name": "animate-expo",
+          "words": 2840,
+          "chars": 17785,
+          "tokens_est": 4446
+        },
+        {
+          "name": "mobile-native",
+          "words": 2690,
+          "chars": 16787,
+          "tokens_est": 4197
+        },
+        {
+          "name": "animation-vocabulary",
+          "words": 2208,
+          "chars": 13181,
+          "tokens_est": 3295
+        },
+        {
+          "name": "impeccable",
+          "words": 1616,
+          "chars": 12131,
+          "tokens_est": 3033
+        },
+        {
+          "name": "animate",
+          "words": 1856,
+          "chars": 11779,
+          "tokens_est": 2945
+        },
+        {
+          "name": "ask-matt",
+          "words": 1769,
+          "chars": 11403,
+          "tokens_est": 2851
+        },
+        {
+          "name": "writing-for-agents",
+          "words": 1777,
+          "chars": 10882,
+          "tokens_est": 2720
+        },
+        {
+          "name": "find-animation-opportunities",
+          "words": 1480,
+          "chars": 9710,
+          "tokens_est": 2428
+        },
+        {
+          "name": "teach",
+          "words": 1488,
+          "chars": 9506,
+          "tokens_est": 2376
+        }
+      ]
+    },
+    "agents": {
+      "frontmatter_total": {
+        "files": 11,
+        "words": 255,
+        "chars": 2145,
+        "tokens_est": 536
+      },
+      "body_total": {
+        "files": 11,
+        "words": 5638,
+        "chars": 38442,
+        "tokens_est": 9612
+      },
+      "items": [
+        {
+          "name": "academic-researcher",
+          "frontmatter": {
+            "words": 28,
+            "chars": 262,
+            "tokens_est": 66
+          },
+          "body": {
+            "words": 628,
+            "chars": 4765,
+            "tokens_est": 1191
+          }
+        },
+        {
+          "name": "backend-engineer",
+          "frontmatter": {
+            "words": 25,
+            "chars": 193,
+            "tokens_est": 48
+          },
+          "body": {
+            "words": 159,
+            "chars": 1150,
+            "tokens_est": 288
+          }
+        },
+        {
+          "name": "devops-infrastructure",
+          "frontmatter": {
+            "words": 18,
+            "chars": 176,
+            "tokens_est": 44
+          },
+          "body": {
+            "words": 213,
+            "chars": 1711,
+            "tokens_est": 428
+          }
+        },
+        {
+          "name": "documentation-writer",
+          "frontmatter": {
+            "words": 22,
+            "chars": 174,
+            "tokens_est": 44
+          },
+          "body": {
+            "words": 182,
+            "chars": 1164,
+            "tokens_est": 291
+          }
+        },
+        {
+          "name": "frontend-ux-ui",
+          "frontmatter": {
+            "words": 27,
+            "chars": 202,
+            "tokens_est": 50
+          },
+          "body": {
+            "words": 1037,
+            "chars": 7028,
+            "tokens_est": 1757
+          }
+        },
+        {
+          "name": "impeccable-documenter",
+          "frontmatter": {
+            "words": 25,
+            "chars": 190,
+            "tokens_est": 48
+          },
+          "body": {
+            "words": 488,
+            "chars": 3140,
+            "tokens_est": 785
+          }
+        },
+        {
+          "name": "impeccable-finish-reviewer",
+          "frontmatter": {
+            "words": 28,
+            "chars": 213,
+            "tokens_est": 53
+          },
+          "body": {
+            "words": 2349,
+            "chars": 15230,
+            "tokens_est": 3808
+          }
+        },
+        {
+          "name": "product-strategist",
+          "frontmatter": {
+            "words": 21,
+            "chars": 184,
+            "tokens_est": 46
+          },
+          "body": {
+            "words": 149,
+            "chars": 1048,
+            "tokens_est": 262
+          }
+        },
+        {
+          "name": "security-reviewer",
+          "frontmatter": {
+            "words": 22,
+            "chars": 213,
+            "tokens_est": 53
+          },
+          "body": {
+            "words": 146,
+            "chars": 1148,
+            "tokens_est": 287
+          }
+        },
+        {
+          "name": "software-architect",
+          "frontmatter": {
+            "words": 18,
+            "chars": 181,
+            "tokens_est": 45
+          },
+          "body": {
+            "words": 142,
+            "chars": 1102,
+            "tokens_est": 276
+          }
+        },
+        {
+          "name": "test-engineer",
+          "frontmatter": {
+            "words": 21,
+            "chars": 157,
+            "tokens_est": 39
+          },
+          "body": {
+            "words": 145,
+            "chars": 956,
+            "tokens_est": 239
+          }
+        }
+      ]
+    },
+    "commands": {
+      "frontmatter_total": {
+        "files": 6,
+        "words": 138,
+        "chars": 1060,
+        "tokens_est": 265
+      },
+      "body_total": {
+        "files": 6,
+        "words": 540,
+        "chars": 4376,
+        "tokens_est": 1094
+      },
+      "items": [
+        {
+          "name": "audit-security",
+          "frontmatter": {
+            "words": 25,
+            "chars": 185,
+            "tokens_est": 46
+          },
+          "body": {
+            "words": 95,
+            "chars": 749,
+            "tokens_est": 187
+          }
+        },
+        {
+          "name": "create-docs",
+          "frontmatter": {
+            "words": 23,
+            "chars": 167,
+            "tokens_est": 42
+          },
+          "body": {
+            "words": 108,
+            "chars": 820,
+            "tokens_est": 205
+          }
+        },
+        {
+          "name": "generate-tests",
+          "frontmatter": {
+            "words": 26,
+            "chars": 199,
+            "tokens_est": 50
+          },
+          "body": {
+            "words": 89,
+            "chars": 655,
+            "tokens_est": 164
+          }
+        },
+        {
+          "name": "plan-feature",
+          "frontmatter": {
+            "words": 19,
+            "chars": 156,
+            "tokens_est": 39
+          },
+          "body": {
+            "words": 90,
+            "chars": 744,
+            "tokens_est": 186
+          }
+        },
+        {
+          "name": "refactor-module",
+          "frontmatter": {
+            "words": 25,
+            "chars": 176,
+            "tokens_est": 44
+          },
+          "body": {
+            "words": 89,
+            "chars": 729,
+            "tokens_est": 182
+          }
+        },
+        {
+          "name": "review-project",
+          "frontmatter": {
+            "words": 20,
+            "chars": 177,
+            "tokens_est": 44
+          },
+          "body": {
+            "words": 69,
+            "chars": 679,
+            "tokens_est": 170
+          }
+        }
+      ]
+    },
+    "always_loaded_total": {
+      "words": 4073,
+      "chars": 29014,
+      "tokens_est": 7253
+    }
+  },
+  "part_b": {
+    "files_scanned": 246,
+    "malformed_lines": 0,
+    "assistant_lines_in_window": 3032,
+    "assistant_messages_dedup": 1434,
+    "sessions": {
+      "main": 7,
+      "subagents": 41
+    },
+    "messages_by_kind": {
+      "main": 430,
+      "subagents": 1004
+    },
+    "usage_totals": {
+      "input_tokens": 3062,
+      "cache_creation_input_tokens": 15858718,
+      "cache_read_input_tokens": 254882886,
+      "output_tokens": 1993484
+    },
+    "by_model": {
+      "claude-sonnet-5-5": {
+        "messages": 792,
+        "input_tokens": 1608,
+        "cache_creation_input_tokens": 7967193,
+        "cache_read_input_tokens": 109547145,
+        "output_tokens": 1340227
+      },
+      "claude-opus-5-5": {
+        "messages": 616,
+        "input_tokens": 1432,
+        "cache_creation_input_tokens": 7629132,
+        "cache_read_input_tokens": 144766317,
+        "output_tokens": 623252
+      },
+      "<synthetic>": {
+        "messages": 15,
+        "input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 0
+      },
+      "claude-haiku-5-5": {
+        "messages": 11,
+        "input_tokens": 22,
+        "cache_creation_input_tokens": 262393,
+        "cache_read_input_tokens": 569424,
+        "output_tokens": 30005
+      }
+    },
+    "main_per_session": {
+      "input_total": {
+        "n": 7,
+        "median": 4766101,
+        "mean": 17599824.6,
+        "p90": 58765392,
+        "min": 90279,
+        "max": 58765392
+      },
+      "output": {
+        "n": 7,
+        "median": 23570,
+        "mean": 57636.3,
+        "p90": 214295,
+        "min": 72,
+        "max": 214295
+      },
+      "calls": {
+        "n": 7,
+        "median": 38,
+        "mean": 61.4,
+        "p90": 172,
+        "min": 1,
+        "max": 172
+      }
+    },
+    "initial_context_main": {
+      "n": 7,
+      "median": 91007,
+      "min": 50673,
+      "max": 270302
+    },
+    "initial_context_subagents": {
+      "n": 41,
+      "median": 70150,
+      "min": 9480,
+      "max": 71539
+    },
+    "top10_main_by_input": [
+      {
+        "project": "-Users-bea-workspace-LiveStream",
+        "session": "03673fed-248b-475c-ab78-93813eb86874",
+        "input_total": 58765392,
+        "calls": 172
+      },
+      {
+        "project": "-Users-bea-Workspace-workflow-claude-codex-etc",
+        "session": "6ac364d3-76d7-4db0-b8e0-53df6e6dc384",
+        "input_total": 34639691,
+        "calls": 110
+      },
+      {
+        "project": "-Users-bea-Workspace-tcc",
+        "session": "d4ad310f-e459-42d1-80e5-447efbba5865",
+        "input_total": 24522879,
+        "calls": 103
+      },
+      {
+        "project": "-Users-bea-workspace-ETIPI",
+        "session": "e0fcb63d-64d4-435f-8008-91b1b085bf3b",
+        "input_total": 4766101,
+        "calls": 38
+      },
+      {
+        "project": "-private-tmp-claude-501--Users-bea-Library-Application-Support-Claude-scratch-workspaces-86d364b6-ab27-4ae3-8d07-76141791dc9b-3530d8ce-c245-4b8f-b268-b2bcca81dbea-scratch-2026-11-21-d52f8c-6ac364d3-76-zb3e5r",
+        "session": "f554e397-52af-429a-9806-a6a70f3b7c5b",
+        "input_total": 245776,
+        "calls": 3
+      },
+      {
+        "project": "-Users-bea-Workspace-workflow-claude-codex-etc",
+        "session": "b780dd22-ad20-4869-a760-f6e41a155a7c",
+        "input_total": 168654,
+        "calls": 3
+      },
+      {
+        "project": "-Users-bea-workspace-Projetos-laesa-app-laesa",
+        "session": "7240b6f6-c4d7-438d-b47b-9400a8cbec5a",
+        "input_total": 90279,
+        "calls": 1
+      }
+    ]
+  }
+}
